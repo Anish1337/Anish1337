@@ -7,8 +7,8 @@
 
 <p align="center">
   <strong>Focus:</strong> C++ / Python <br/>
-  <strong>Projects:</strong> mini-redis-cpp / algoverse research / coursera modern robotics<br/>
-  <strong>Interests:</strong> Systems · ML/AI · Robotics
+  <strong>Projects:</strong> mini-redis-cpp / algoverse research / coursera financial engineering<br/>
+  <strong>Interests:</strong> Systems · ML/AI · Finance
 </p>
 
 <div align="center">
