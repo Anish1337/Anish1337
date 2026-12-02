@@ -25,7 +25,7 @@
 <h2 align="center">⚒️ Languages / Tools ⚒️</h2>
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=cpp, python, java, lua, bash, rust" />
+  <img src="https://skillicons.dev/icons?i=cpp,python,java,lua,bash,rust" />
   <br/>
   <img src="https://skillicons.dev/icons?i=linux,arch,git,github,cmake,neovim,visualstudio,redis,pytorch" />
 </div>
