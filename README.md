@@ -7,7 +7,7 @@
 
 <p align="center">
   <strong>Focus:</strong> C++ / Python <br/>
-  <strong>Projects:</strong> mini-redis-cpp / algoverse research / coursera financial engineering<br/>
+  <strong>Projects:</strong> mini-redis-cpp / algoverse research / <br/pyponder>
   <strong>Interests:</strong> Systems · ML/AI · Finance
 </p>
 
